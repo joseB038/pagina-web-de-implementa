@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historia del Béisbol</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('fondo.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: #333;
+    }
+
+    header {
+      background-color: rgba(224, 224, 224, 0.9);
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background-color: rgba(220, 220, 220, 0.9);
+      padding: 10px;
+    }
+
+    nav button {
+      background-color: #ffffff;
+      border: 1px solid #ccc;
+      margin: 5px;
+      padding: 10px 20px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      font-size: 1em;
+    }
+
+    nav button:hover {
+      background-color: #f0f0f0;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.95);
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      border-radius: 8px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      margin: 20px 0;
+      border-radius: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    @media (max-width: 600px) {
+      nav button {
+        width: 100%;
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+
+  <header>
+    <h1>Explorando el Béisbol</h1>
+    <p>Un recorrido por la historia, reglas y evolución tecnológica del deporte</p>
+  </header>
+
+  <nav>
+    <button onclick="mostrarContenido('origen')">Origen del Béisbol</button>
+    <button onclick="mostrarContenido('afroamericano')">Primer Afroamericano</button>
+    <button onclick="mostrarContenido('mejor')">Mejor Jugador</button>
+    <button onclick="mostrarContenido('reglas')">Reglas del Béisbol</button>
+    <button onclick="mostrarContenido('funciona')">Cómo Funciona</button>
+    <button onclick="mostrarContenido('tecnologia')">Tecnología en el Béisbol</button>
+    <button onclick="mostrarContenido('historia')">Historia</button>
+    <button onclick="mostrarContenido('evolucion')">evolucion</button>
+ <button onclick="mostrarContenido('video')">video</button>
+<button onclick="mostrarContenido('glosario')">glosario</button>
+
+
+  </nav>
+
+  <main id="contenido">
+    <h2>Bienvenido a la Historia del Béisbol</h2>
+    <p>Esta página está dedicada a explorar el fascinante mundo del béisbol, desde sus orígenes en el siglo XVII hasta su evolución como uno de los deportes más populares del planeta. Aquí descubrirás cómo nació este juego, quiénes rompieron barreras históricas, cómo se juega, cuáles son sus reglas y qué tecnologías están transformando su práctica.</p>
+    <p>El béisbol no solo es un deporte, es una expresión cultural que ha influido en generaciones. Desde los campos polvorientos de Hoboken hasta los estadios futuristas de las Grandes Ligas, cada capítulo de su historia está lleno de pasión, innovación y lucha por la igualdad.</p>
+    <p>Durante más de un siglo, el béisbol ha sido testigo de momentos históricos que han marcado la sociedad: la integración racial con Jackie Robinson, el surgimiento de leyendas como Babe Ruth y Shohei Ohtani, y la revolución tecnológica que ha cambiado la forma en que se entrena, se analiza y se vive el juego.</p>
+    <p>Además de ser un deporte competitivo, el béisbol es una herramienta educativa, un símbolo de identidad nacional y una fuente de inspiración para millones de personas. Su estructura estratégica, sus reglas precisas y su ritmo único lo convierten en una experiencia que combina habilidad, inteligencia y emoción.</p>
+    <p>Explora cada sección para conocer más sobre los momentos clave, los héroes legendarios y los avances que han llevado al béisbol a convertirse en una experiencia global. Ya seas fanático, estudiante o simplemente curioso, esta página te ofrece una mirada completa y enriquecedora al universo del béisbol.</p>
+    <img src="78.jpg">
+  </main>
+
+  <script>
+    const temas = {
+      origen: `
+        <h2>⚾ Origen del Béisbol</h2>
+        <img src="origen.jpg">
+        <p>El béisbol moderno nació en Estados Unidos en el siglo XIX, pero sus raíces se remontan a juegos europeos como el “Rounders” y el “Stoolball”.</p>
+        <p>En 1845, Alexander Cartwright publicó las primeras reglas oficiales del béisbol, conocidas como las Knickerbocker Rules.</p>
+        <p>El primer partido oficial se jugó el 19 de junio de 1846 entre los Knickerbockers y el New York Club en Hoboken, Nueva Jersey.</p>
+        <p>Durante la Guerra Civil de EE. UU., el béisbol se popularizó entre los soldados, lo que ayudó a expandirlo por todo el país.</p>
+        <p>En 1876 se fundó la Liga Nacional de Béisbol Profesional, la más antigua de las Grandes Ligas.</p>
+      `,
+
+     historia: `
+      <h2>⚾ Historia del Béisbol</h2>
+     <img src="historia.jpg" alt="Historia del béisbol">
+     <p>El béisbol tiene raíces en juegos europeos como el “Rounders” y el “Stoolball”, practicados en Inglaterra desde el siglo XVII. Estos juegos fueron adaptados y evolucionaron en América del Norte durante el siglo XIX.</p>
+      <p>En 1845, Alexander Cartwright, miembro del club Knickerbocker de Nueva York, estableció las primeras reglas formales del béisbol, conocidas como las “Knickerbocker Rules”. Estas reglas definieron el diamante, las bases, los outs y el rol del lanzador.</p>
+     <p>El primer partido oficial bajo estas reglas se jugó el 19 de junio de 1846 entre los Knickerbockers y el New York Club en Hoboken, Nueva Jersey.</p>
+     <p>Durante la Guerra Civil de Estados Unidos (1861–1865), el béisbol se difundió entre los soldados, lo que ayudó a expandir el deporte por todo el país.</p>
+     <p>En 1876 se fundó la Liga Nacional de Béisbol Profesional, considerada la más antigua de las Grandes Ligas. Más tarde, en 1903, se estableció la Serie Mundial entre la Liga Nacional y la Liga Americana.</p>
+      <p>Desde entonces, el béisbol ha evolucionado hasta convertirse en uno de los deportes más populares del mundo, con ligas profesionales en América, Asia y el Caribe, y una rica historia de innovación, inclusión y competencia.</p>
+      `,
+   evolucion: `
+      
+  <h2>⚾ La evolución del béisbol: de pasatiempo rural a fenómeno global</h2>
+
+  <h3>🏞️ Orígenes humildes y raíces europeas</h3>
+  <p>El béisbol moderno tiene sus raíces en juegos de bate y pelota practicados en Europa desde el siglo XVII. Actividades como el “rounders” en Inglaterra y el “stoolball” en el sur de Europa sirvieron como base para lo que más tarde se convertiría en el deporte nacional de Estados Unidos.</p>
+  <p>Estos juegos eran populares entre niños y adultos, y se jugaban en campos abiertos con reglas informales. A mediados del siglo XIX, el béisbol comenzó a tomar forma en Estados Unidos.</p>
+  <p>En 1845, Alexander Cartwright, miembro del club Knickerbocker de Nueva York, redactó las primeras reglas oficiales del juego, conocidas como las “Knickerbocker Rules”. Estas normas definieron aspectos fundamentales como el número de jugadores, el diseño del campo, las bases y el sistema de outs.</p>
+  <p>Un año después, se jugó el primer partido oficial entre los Knickerbockers y el New York Club en Hoboken, Nueva Jersey.</p>
+  <p>Durante la Guerra Civil estadounidense (1861–1865), el béisbol se popularizó entre los soldados, quienes lo practicaban como forma de entretenimiento. Al regresar a sus hogares, llevaron consigo el juego, ayudando a expandirlo por todo el país.</p>
+  <p>En 1876 se fundó la Liga Nacional de Béisbol Profesional, marcando el inicio de las Grandes Ligas y el establecimiento del béisbol como deporte profesional.</p>
+
+  <h3>🧍🏾 Jackie Robinson y la integración racial</h3>
+  <p>En 1947, Jackie Robinson se convirtió en el primer afroamericano en jugar en las Grandes Ligas modernas. Su debut con los Brooklyn Dodgers rompió la barrera racial en un deporte que, hasta entonces, había estado segregado.</p>
+  <p>Antes de Robinson, los jugadores afroamericanos solo podían participar en las Ligas Negras, donde demostraban un nivel de talento igual o superior al de las ligas blancas.</p>
+  <p>La llegada de Robinson no solo transformó el béisbol, sino que también tuvo un impacto profundo en la sociedad estadounidense. Su valentía, disciplina y rendimiento deportivo abrieron las puertas para miles de jugadores afroamericanos y de otras minorías étnicas.</p>
+  <p>En 1997, su número 42 fue retirado por todos los equipos de la MLB, y cada 15 de abril se celebra el Día de Jackie Robinson en su honor.</p>
+
+     `,
+ video: `
+        <h2>⚾ video</h2>
+       <a  href="https://youtu.be/JZ8a5l0WYzs?si=5x9YwIRZmLC53bpX">video</a>
+       <p>video que explica mas afondo del biesbol y sus funciones y historia.</p>
+      `,
+    glosario: `
+        <h2>⚾ glosario</h2>
+         <a  href=" https://www.canva.com/design/DAG0H7WQ3NY/G2yCoq_sp9bhFrcz3-JEGA/edit?utm_content=DAG0H7WQ3NY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">glosario</a>
+       <p>glosario elavorado en canva .
+        viene con una amplia infomarcion de como funciona cada cosa.</p>
+      `,
+
+
+      afroamericano: `
+        <h2>✊ Jackie Robinson: Primer Afroamericano</h2>
+        <img src="negro.jpg">
+        <p>Jackie Robinson debutó el 15 de abril de 1947 con los Brooklyn Dodgers, rompiendo la barrera racial en la MLB.</p>
+        <p>Antes de eso, los jugadores afroamericanos solo podían participar en las Ligas Negras.</p>
+        <p>Fue Novato del Año, MVP en 1949, y participó en 6 Juegos de Estrellas.</p>
+        <p>Su número 42 fue retirado por todos los equipos de la MLB en 1997.</p>
+      `,
+      mejor: `
+        <h2>🏆 Shohei Ohtani: Mejor Jugador</h2>
+        <img src="mejor.jpg">
+        <p>En la actualidad, el mejor jugador es considerado Shohei Ohtani, de los Dodgers:</p>
+        <ul>
+          <li>Primera temporada con 50 jonrones y 50 robos de base.</li>
+          <li>3 MVPs unánimes como bateador y lanzador.</li>
+        </ul>
+        <p>Otros grandes jugadores:</p>
+        <ul>
+          <li>Babe Ruth: 714 jonrones.</li>
+          <li>Willie Mays y Hank Aaron: leyendas completas.</li>
+          <li>Barry Bonds: récord de jonrones (762), aunque polémico.</li>
+        </ul>
+      `,
+      reglas: `
+        <h2>📜 Reglas del Béisbol</h2>
+        <img src="reglas.jpg">
+        <p>Un partido tiene 9 entradas, cada una con ofensiva y defensiva.</p>
+        <p>El equipo ofensivo batea y corre bases para anotar carreras.</p>
+        <p>El equipo defensivo busca hacer 3 outs para cambiar de turno.</p>
+        <p>Un partido tiene 9 entradas, cada una con ofensiva y defensiva.</p>
+        <p>El equipo ofensivo batea y corre bases para anotar carreras.</p>
+        <p>El equipo defensivo busca hacer 3 outs para cambiar de turno.</p> 
+         <p> El bateador debe golpear la pelota lanzada por el pitcher y tratar de avanzar por las bases.
+
+    <p> Un jugador anota una carrera si recorre las cuatro bases y regresa al home.
+     El bateador puede avanzar por:Hit: golpea la pelota y llega a base.
+Base por bolas (walk): recibe 4 lanzamientos fuera de zona de strike.
+Error: falla defensiva que le permite avanzar.
+Golpeado por el lanzamiento: si la pelota lo impacta sin intención.  .</p>
+       
+
+<p>El equipo defensivo busca hacer 3 outs para terminar la mitad de la entrada.
+Formas de hacer out:
+Strikeout: 3 strikes sin conectar la pelota.
+Flyout: atrapar la pelota en el aire.
+Force out: lanzar la pelota a la base antes de que llegue el corredor.
+Tag out: tocar al corredor con la pelota mientras está fuera de base..</p>
+        <p>Pitcher: lanza la pelota desde el montículo.
+Catcher: recibe los lanzamientos detrás del home.
+Primera, segunda y tercera base: cubren sus respectivas bases.
+Shortstop: entre segunda y tercera base.
+Jardineros (outfielders): izquierdo, central y derecho..</p>
+
+
+
+
+
+
+       <p>El bateador debe golpear la pelota lanzada por el pitcher y tratar de avanzar por las bases.
+
+Un jugador anota una carrera si recorre las cuatro bases y regresa al home.
+
+El bateador puede avanzar por:
+
+Hit: golpea la pelota y llega a base.
+
+Base por bolas (walk): recibe 4 lanzamientos fuera de zona de strike.
+
+Error: falla defensiva que le permite avanzar.
+
+Golpeado por el lanzamiento: si la pelota lo impacta sin intención. </p>
+   <p>El bateador debe golpear la pelota lanzada por el pitcher y tratar de avanzar por las bases.
+    
+       
+        <ul>
+          <li>Out por 3 strikes.</li>
+          <li>Captura de pelota antes de tocar el suelo.</li>
+          <li>Tocar al corredor fuera de base.</li>
+          </ul>
+        <p>4 bolas malas permiten avanzar a primera base. Un home run ocurre cuando la pelota sale del campo entre líneas válidas.</p>
+      
+      
+      
+      
+        `,
+      funciona: `
+        <h2>⚙️ Cómo Funciona el Béisbol</h2>
+        <img src="funcion.jpg">
+        <p>Dos equipos de 9 jugadores compiten para anotar más carreras.</p>
+        <p>Se alternan entre ofensiva (bateo) y defensiva (campo).</p>
+        <p>El juego termina tras 9 entradas, o más si hay empate.</p>
+        <p>Las posiciones incluyen: lanzador, receptor, infield
+        <p>Las posiciones incluyen: lanzador, receptor, infielders (primera, segunda, tercera base y shortstop) y jardineros (left field, center field y right field).</p>
+      `,
+      tecnologia: `
+        <h2>🧠 Tecnologías en el Béisbol</h2>
+        <img src="tecnologia.jpg">
+        <ul>
+          <li><strong>Repetición instantánea:</strong> permite revisar jugadas dudosas y corregir errores arbitrales.</li>
+          <li><strong>Statcast:</strong> sistema de rastreo que mide velocidad de lanzamiento, trayectoria de la pelota y desplazamiento de jugadores.</li>
+          <li><strong>ABS (Automated Balls and Strikes):</strong> sistema automatizado para cantar bolas y strikes, previsto para implementarse oficialmente en 2026.</li>
+          <li><strong>Realidad aumentada y entrenamiento virtual:</strong> simulan jugadas y mejoran la técnica de los jugadores.</li>
+          <li><strong>Apps móviles:</strong> ofrecen estadísticas en tiempo real, transmisiones, compra de boletos y experiencias interactivas para los fans.</li>
+        </ul>
+      `,
+    };
+
+    function mostrarContenido(clave) {
+      document.getElementById("contenido").innerHTML = temas[clave];
+    }
+  </script>
+
+</body>
+</html>
